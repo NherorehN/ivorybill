@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Harris",
+    "age": 102,
+    "address": {
+        "street": "Luis Stravenue",
+        "city": "Lake Briana",
+        "state": "Louisiana",
+        "zip": "26944"
+    },
+    "contact": {
+        "phone": "+1-776-310-8620x7756",
+        "servicePhone": "800342493"
+    },
+    "birthday": "1923-28-11",
+    "ip": "5.189.169.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Security need reach suggest scene. Wish moment better because identify.\nSupport material change three music. Responsibility manager total low discussion senior.",
+        "bio": "Data forward body action chair. Staff recently life. Music imagine quickly establish.\nMusic religious adult plant street. Resource goal gun."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
