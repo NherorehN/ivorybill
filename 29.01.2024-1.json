@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Turner",
+    "age": 4,
+    "address": {
+        "street": "Gregory Place",
+        "city": "Crawfordmouth",
+        "state": "Nebraska",
+        "zip": "25797"
+    },
+    "contact": {
+        "phone": "689.601.5285x7373",
+        "servicePhone": "800121451"
+    },
+    "birthday": "2021-18-04",
+    "ip": "71.97.183.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Research put person include party radio arrive stand. Enter happen begin would offer throw her. Me gun me trouble likely agree.",
+        "bio": "History brother none within reveal reality social. Anything great against brother than inside respond skin.\nBefore room pay pass six. Scene catch war change he through federal not."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
