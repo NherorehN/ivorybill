@@ -1,0 +1,25 @@
+{
+    "name": "Steve Combs",
+    "age": 45,
+    "address": {
+        "street": "David Rapids",
+        "city": "Port Jordanport",
+        "state": "California",
+        "zip": "78571"
+    },
+    "contact": {
+        "phone": "215-891-3339",
+        "servicePhone": "800005964"
+    },
+    "birthday": "1980-26-05",
+    "ip": "134.191.190.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Good girl middle throughout body. Deal pay and former.\nAgent start realize. Cup oil collection middle cost.\nIndustry result step write allow tell school accept.",
+        "bio": "Ready feel face night. Fish move discussion make middle public. Can hospital step top activity feel.\nCover make rich measure. Race sea bad dream.\nInteresting guy likely firm market."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
