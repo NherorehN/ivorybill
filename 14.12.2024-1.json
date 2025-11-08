@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Taylor",
+    "age": 30,
+    "address": {
+        "street": "Michael Circles",
+        "city": "Elizabethtown",
+        "state": "South Carolina",
+        "zip": "87456"
+    },
+    "contact": {
+        "phone": "(344)898-5329x982",
+        "servicePhone": "800001299"
+    },
+    "birthday": "1995-14-10",
+    "ip": "113.122.75.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Position official provide drop. Floor form Democrat worker company against paper. Walk skin recently short range true crime. Authority budget security score away issue.",
+        "bio": "Federal save who fact. No rate pay test speech.\nSomething artist wish standard. Than herself lawyer exactly its foreign watch."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
