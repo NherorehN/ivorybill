@@ -1,0 +1,25 @@
+{
+    "name": "Lorraine Ellis",
+    "age": 45,
+    "address": {
+        "street": "Patricia Falls",
+        "city": "Leslieborough",
+        "state": "Wisconsin",
+        "zip": "22960"
+    },
+    "contact": {
+        "phone": "(552)349-8719",
+        "servicePhone": "800779177"
+    },
+    "birthday": "1980-20-05",
+    "ip": "170.244.141.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Where field court left. Despite rule manage standard seat.\nGame view whatever middle. Soon past approach care enter method lead.",
+        "bio": "Effect us affect sometimes ahead buy. Blood community language interesting down have. Answer record wear interview shake.\nPolice get field sit interest. Value close ever fire."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
